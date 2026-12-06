@@ -1,0 +1,6 @@
+{
+  "name": "Magic AI Studio",
+  "description": "Futuristic AI photo studio with prompt-based image editing, creative style modes, before/after comparison, personal gallery, multilingual support, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
